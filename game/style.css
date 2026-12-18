@@ -36,7 +36,7 @@ button { font-family: inherit; cursor: pointer; }
 /* ---------- cards ---------- */
 .card { border: 3px solid; border-radius: 11px; padding: 4px 6px; text-align: left; box-shadow: 0 3px 7px rgba(90,60,10,.28); }
 .card .card-art { width: 100%; display: block; border-radius: 7px; }
-.card-hand { width: 137px; height: 196px; transition: transform .15s; }
+.card-hand { width: 133px; height: 196px; transition: transform .15s; }
 .card-hand:hover { transform: translateY(-7px); }
 .card-hand.selected { outline: 4px solid #0f766e; transform: translateY(-10px); }
 .card-hand.dim { filter: grayscale(.55) opacity(.72); }
@@ -89,28 +89,32 @@ button { font-family: inherit; cursor: pointer; }
 .lane-side { display: flex; gap: 9px; justify-content: center; min-height: 112px; }
 .lane-empty { align-self: center; border: 3px dashed #c9a45c; border-radius: 11px; padding: 26px 12px; color: #8a6a30; font-weight: bold; font-size: 14px; }
 .clash-bar { display: flex; align-items: center; justify-content: space-between; margin: 5px 2px; background: #0f766e; color: #fff; border-radius: 999px; padding: 2px 14px; }
-.clash-rival, .clash-player { font-size: 24px; font-weight: bold; }
+.clash-rival, .clash-player { font-size: 23px; font-weight: bold; white-space: nowrap; }
+.clash-rival small, .clash-player small { font-size: 12.5px; letter-spacing: 1px; vertical-align: 2px; }
 .clash-rival { color: #fecaca; } .clash-player { color: #bbf7d0; }
 .clash-vs { font-size: 15px; font-weight: bold; letter-spacing: .5px; }
 
 /* ---------- player strip ---------- */
-.player-strip { display: flex; gap: 14px; margin-top: 8px; align-items: stretch; }
-.player-id { width: 268px; background: #fff8e6; border: 3px solid #0f766e; border-radius: 14px; padding: 8px 12px; }
-.ember { font-size: 17px; margin: 4px 0; }
+.player-strip { display: flex; gap: 12px; margin-top: 6px; align-items: stretch; }
+.player-id { width: 260px; flex: none; background: #fff8e6; border: 3px solid #0f766e; border-radius: 14px; padding: 7px 11px; }
+.player-id .life-label { width: 74px; }
+.player-id .life-track { min-width: 64px; }
+.player-id .life-num { font-size: 18px; }
+.ember { font-size: 17px; margin: 2px 0; }
 .ember b { color: #c2410c; font-size: 20px; }
 .ember-pips { color: #ea580c; letter-spacing: 2px; }
 .ember-pips .spent { color: #d8c49a; }
-.relics { display: flex; flex-wrap: wrap; gap: 5px; margin: 5px 0; }
+.relics { display: flex; flex-wrap: wrap; gap: 4px; margin: 3px 0; }
 .relics.center { justify-content: center; }
-.relic { background: #fef3c7; border: 2px solid #d99a06; border-radius: 999px; padding: 2px 9px; font-size: 13px; font-weight: bold; }
+.relic { background: #fef3c7; border: 2px solid #d99a06; border-radius: 999px; padding: 1px 8px; font-size: 12.5px; font-weight: bold; }
 .relic.none { background: none; border-style: dashed; color: #8a6a30; }
-.log { font-size: 13.5px; font-style: italic; color: #5b4517; line-height: 1.25; }
-.player-hand { display: flex; gap: 9px; flex: 1; }
-.actions { width: 122px; display: flex; flex-direction: column; gap: 8px; }
-#end-turn { background: #0f766e; color: #fff; border: 3px solid #0a4f4a; border-radius: 14px; font-size: 19px; font-weight: bold; padding: 14px 6px; }
-#end-turn small { display: block; font-size: 11.5px; font-weight: normal; margin-top: 4px; line-height: 1.25; }
+.log { font-size: 13px; font-style: italic; color: #5b4517; line-height: 1.2; }
+.player-hand { display: flex; gap: 8px; flex: none; }
+.actions { width: 124px; flex: none; display: flex; flex-direction: column; gap: 8px; }
+#end-turn { background: #0f766e; color: #fff; border: 3px solid #0a4f4a; border-radius: 14px; font-size: 17px; font-weight: bold; padding: 11px 4px; white-space: nowrap; }
+#end-turn small { display: block; font-size: 11.5px; font-weight: normal; margin-top: 4px; line-height: 1.25; white-space: normal; }
 #end-turn:hover { background: #14a08f; }
-.hint { font-size: 12.5px; text-align: center; color: #6b5322; line-height: 1.45; }
+.hint { font-size: 12px; text-align: center; color: #6b5322; line-height: 1.4; }
 
 /* ---------- screens ---------- */
 .screen { text-align: center; padding-top: 10px; }

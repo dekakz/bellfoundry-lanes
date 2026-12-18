@@ -61,9 +61,9 @@ const RENDER = (() => {
         + '<div class="lane-rings"><span title="your rings">YOU ' + pips(L.ringsPlayer, '#2e9e4f') + '</span>'
         + '<span title="rival rings">RIVAL ' + pips(L.ringsRival, '#c0392b') + '</span></div></header>'
         + '<div class="lane-side rival-side">' + L.rival.map(c => cardHTML(c, 'lane')).join('') + empty('rival') + '</div>'
-        + '<div class="clash-bar"><span class="clash-rival">' + pv.rival + '</span>'
+        + '<div class="clash-bar"><span class="clash-player"><small>YOU</small> ' + pv.player + '</span>'
         + '<span class="clash-vs">' + (pv.player > pv.rival ? '▲ you ring it' : pv.rival > pv.player ? '▼ rival rings it' : '⚖ dead heat') + '</span>'
-        + '<span class="clash-player">' + pv.player + '</span></div>'
+        + '<span class="clash-rival">' + pv.rival + ' <small>RIVAL</small></span></div>'
         + '<div class="lane-side player-side">' + L.player.map(c => cardHTML(c, 'lane')).join('') + empty('player') + '</div>'
         + '</section>';
     }).join('');
@@ -90,7 +90,7 @@ const RENDER = (() => {
       + '<div class="player-hand">' + state.hand.map((c, i) =>
           cardHTML(c, 'hand', { index: i, selected: state.selected === i, affordable: c.cost <= state.ember })).join('') + '</div>'
       + '<div class="actions"><button id="end-turn">END TURN ⏎<small>rival plays, lanes clash, bells ring</small></button>'
-      + '<div class="hint">keys 1–6 pick card<br>Q W E play to lane<br>Space = end turn</div></div></div>';
+      + '<div class="hint">1–6 pick card<br>Q W E play lane<br>Space end turn</div></div></div>';
   }
 
   function titleHTML() {
